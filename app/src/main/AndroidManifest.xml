@@ -10,6 +10,10 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
 
     <application
         android:name=".BaseApplication"
@@ -23,7 +27,7 @@
         android:theme="@style/Theme.WalletDemo"
         tools:targetApi="31">
         <activity
-            android:name=".MainActivity"
+            android:name=".demo.DemoActivity"
             android:exported="true"
             android:label="@string/app_name">
             <intent-filter>
@@ -32,6 +36,65 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name" />
+
+        <activity
+            android:name=".camera.CameraActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".record.RecordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".audio.AudioRecordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".gb28181.GB28181Activity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".jni.JniDemoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".preview.MediaPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".preview.PhotoViewerActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".preview.VideoPlayerActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
+
+        <activity
+            android:name=".preview.AudioPlayerActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.WalletDemo" />
 
         <service
             android:name=".service.AliveService"

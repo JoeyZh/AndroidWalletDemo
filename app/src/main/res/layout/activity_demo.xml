@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="32dp"
+        android:text="Android Demo 集合"
+        android:textColor="@color/primary"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- 副标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:text="基于 Camera2 API 实现"
+        android:textColor="@android:color/darker_gray"
+        android:textSize="14sp" />
+
+    <!-- 按钮列表 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:orientation="vertical">
+
+        <!-- 媒体预览 -->
+        <Button
+            android:id="@+id/btnMediaPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:padding="16dp"
+            android:text="📁 媒体预览"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- 拍照 Demo -->
+        <Button
+            android:id="@+id/btnCameraDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:padding="16dp"
+            android:text="📷 拍照 Demo"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- 录像 Demo -->
+        <Button
+            android:id="@+id/btnRecordDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:padding="16dp"
+            android:text="🎥 录像 Demo"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- 录音 Demo -->
+        <Button
+            android:id="@+id/btnAudioRecordDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:padding="16dp"
+            android:text="🎙️ 录音 Demo"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- GB28181 Demo -->
+        <Button
+            android:id="@+id/btnGB28181Demo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:padding="16dp"
+            android:text="📡 GB28181 直播"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- JNI Demo -->
+        <Button
+            android:id="@+id/btnJNIDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:padding="16dp"
+            android:text="🔧 JNI Demo"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,5 +1,6 @@
 <resources>
-    <string name="app_name">walletDemo</string>
+    <string name="app_name">视频demo</string>
     <string name="title_wallet">Wallet</string>
     <string name="title_defi">Defi</string>
+    <string name="gb28181_description">说明：\n1. GB28181 是中国安防行业标准协议\n2. 需要配置 SIP 服务器地址和用户 ID\n3. 通过 INVITE 消息发起视频会话\n4. RTP 流通过 UDP 传输\n5. 此为演示代码，生产环境需使用专业 SIP 库</string>
 </resources>
